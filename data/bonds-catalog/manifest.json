@@ -2,129 +2,129 @@
   "version": 1,
   "generatedAt": null,
   "sourceFile": "bonds-catalog.json",
-  "recordCount": 648768,
+  "recordCount": 650176,
   "partCount": 20,
   "hasSearchableNames": true,
   "parts": [
     {
       "file": "part-0001.json",
-      "records": 34224,
-      "bytes": 8388562,
-      "sha256": "1bd37f1d5a3a6c81c078bf7236aab32eeee7e1a71755a7caf56ad56be85b9dea"
+      "records": 34221,
+      "bytes": 8388619,
+      "sha256": "a66e396fea07baedf616c150f27c977e608a6d6207146d0b4b0d7776bbcb1b10"
     },
     {
       "file": "part-0002.json",
-      "records": 33294,
-      "bytes": 8388575,
-      "sha256": "cf0a7000a1dc9cfe1137dd3a59f3acb3a9b5346d06f251728cb2843ae59e64e7"
+      "records": 33305,
+      "bytes": 8388573,
+      "sha256": "1bd86b2137371a949d74d497e488730e59a610f9d624774dc4168fb607224161"
     },
     {
       "file": "part-0003.json",
-      "records": 32119,
-      "bytes": 8388380,
-      "sha256": "214f2188796173bfc06e63d7245e439e2f6898f9c41f12f4f4d0aeeebf360ce3"
+      "records": 32088,
+      "bytes": 8388616,
+      "sha256": "5207b277ea216564a827b022f8ff77d1eda221793ade1ba8d1c9702c509a8d79"
     },
     {
       "file": "part-0004.json",
-      "records": 32134,
-      "bytes": 8388432,
-      "sha256": "6b09692eeafdac8eb241d5d9ecc9dfdbcb203436e9d4353124325038b93bccf2"
+      "records": 32149,
+      "bytes": 8388422,
+      "sha256": "2bd43ea6d1fc995659d6870f24c205c12396960e63f675408d4ddcef8ea1e6fb"
     },
     {
       "file": "part-0005.json",
-      "records": 31438,
-      "bytes": 8388402,
-      "sha256": "592746b9d5611b8505f72ad68f77cef973efaae9a2c88265dee48dc15bf6ea6a"
+      "records": 31425,
+      "bytes": 8388460,
+      "sha256": "a3980aa9aa2203fff4624b50c398d7a4660047105e812bc9147d5f1fc8d4a8ce"
     },
     {
       "file": "part-0006.json",
-      "records": 34037,
-      "bytes": 8388552,
-      "sha256": "7afeae96584914419960552800f6282c6dfad400a8f774f2d25b7be7ec52630f"
+      "records": 34148,
+      "bytes": 8388602,
+      "sha256": "d40639cf6c5e18c10ed876d2793a01004f23e1b47fe51835eb4bd4868dfc6a21"
     },
     {
       "file": "part-0007.json",
-      "records": 31730,
-      "bytes": 8388588,
-      "sha256": "a35b0e6eb24a7459a1c6edf1ea147302bce1a2f4c6425475c3321fcdcfb2c51e"
+      "records": 31738,
+      "bytes": 8388465,
+      "sha256": "ce5cf29ef1665a5e1e3eb1169976468ff96173d6874c33abb917117dee1e63e3"
     },
     {
       "file": "part-0008.json",
-      "records": 31944,
-      "bytes": 8388544,
-      "sha256": "122bcd7ec89e3802dd187bff479d4637d3c5cc3b08ca87d8060112a559211561"
+      "records": 31938,
+      "bytes": 8388385,
+      "sha256": "02a7d43bed9b28b0999071c1ede4902320be25325f4337fad63895f003cad0aa"
     },
     {
       "file": "part-0009.json",
-      "records": 32739,
-      "bytes": 8388561,
-      "sha256": "82132ca56ebdc44e2853f8546f8e9b2d3f1648edaccc66c7a9c14e1ddf5af047"
+      "records": 32737,
+      "bytes": 8388503,
+      "sha256": "b33f34ce4a5dc4a32ae11e3f651d6d0a840d6170c809657f21e0c7c7f1b9c74a"
     },
     {
       "file": "part-0010.json",
-      "records": 31599,
-      "bytes": 8388375,
-      "sha256": "bbef0f96273245e25b1099728e3e3e40a92f21686789c5a3868fd0680645c0d9"
+      "records": 31620,
+      "bytes": 8388424,
+      "sha256": "0710fafb9390e6413f6e8478b52b83ebcdcebb73a5860bc0c33e4847e89fbd56"
     },
     {
       "file": "part-0011.json",
-      "records": 32167,
-      "bytes": 8388607,
-      "sha256": "1468c92ea25ed6969224b294c815901bfecec1b648a79457319e8675dced0154"
+      "records": 32206,
+      "bytes": 8388566,
+      "sha256": "335e2cb2415a9f8c8f658fa1fab329401339dfa3da14f0b9a6601599f039567f"
     },
     {
       "file": "part-0012.json",
-      "records": 33036,
-      "bytes": 8388602,
-      "sha256": "5b9a29c2ee010549ef53e453c0ce57e95ce5982bb2a9552e650fe096a1fbc54f"
+      "records": 32848,
+      "bytes": 8388418,
+      "sha256": "aff861976e0200c69890ccd3ef3fec06141989b59df79f3624709a8af6832471"
     },
     {
       "file": "part-0013.json",
-      "records": 33459,
-      "bytes": 8388596,
-      "sha256": "a87fcc86608bbadaa17241b117a69e372a0cb7132562cc9e8c7de2bd7115a7be"
+      "records": 33541,
+      "bytes": 8388501,
+      "sha256": "ef79777a16616409ef78b80d8f09098cf3e0f45c9c60f58831dc1f3170a8ad15"
     },
     {
       "file": "part-0014.json",
-      "records": 34832,
-      "bytes": 8388485,
-      "sha256": "952ea988c9f739e117135b0528976334f80a3a23f71b62417f3bf29e8725a011"
+      "records": 34774,
+      "bytes": 8388572,
+      "sha256": "9375a606aed9b1edafad2d65720a0f972904d1c3795d1d3f6fd46a001069c8ad"
     },
     {
       "file": "part-0015.json",
-      "records": 33134,
-      "bytes": 8388450,
-      "sha256": "d3908c496b9e6c10ef8283833b293c143c249c47d112b633782c300d48499cb1"
+      "records": 33258,
+      "bytes": 8388452,
+      "sha256": "df1457b1d5dc0a03b691c9ce30ac346c4144e4304b962875710519f4ffba4f72"
     },
     {
       "file": "part-0016.json",
-      "records": 30691,
-      "bytes": 8388535,
-      "sha256": "7173c5dd2bbca721faeae1439059f5b6f09d5f978e05d2a17eef816f3377a8aa"
+      "records": 30664,
+      "bytes": 8388570,
+      "sha256": "f617f44713046b60b8c47909af7b5779c6e2e319059cdc83579601071e2737f7"
     },
     {
       "file": "part-0017.json",
-      "records": 31699,
-      "bytes": 8388355,
-      "sha256": "0b987ba1f5c7d27135655c84b0b353c1d66ea538075b2a8fe714d218a787669d"
+      "records": 31752,
+      "bytes": 8388588,
+      "sha256": "ea7347c94cf8b44e2c5f01fbabf578d1915d9c094e697d9b9ecd7e0fd2e0b335"
     },
     {
       "file": "part-0018.json",
-      "records": 31548,
-      "bytes": 8388623,
-      "sha256": "7e773e488a76cd11d474d21d5c876acc80e5f1ca2db8332855b339fbe268b539"
+      "records": 31451,
+      "bytes": 8388404,
+      "sha256": "ed397916748396e73fcaed7b23a7f0d1b73bf5e9a4ffe913d3ffc2e7879ef872"
     },
     {
       "file": "part-0019.json",
-      "records": 33014,
-      "bytes": 8388541,
-      "sha256": "3d788f28a1a590303e9c0a9ffd775e227489ab7f2bda64fa1df69559ff8a4053"
+      "records": 33030,
+      "bytes": 8388391,
+      "sha256": "91b177e51e4fff592f5b50d60b4fff1c207bd25b867826ac4ff030edf099e2cf"
     },
     {
       "file": "part-0020.json",
-      "records": 29930,
-      "bytes": 7526056,
-      "sha256": "c8ce6a337696ff17274080dc9edf8f9a681745176c0e2b24cdddd92235091724"
+      "records": 31283,
+      "bytes": 7886572,
+      "sha256": "9f15ea14e8a45e53d9f8e8d17df78bbcbf88eaa73df5ad5998c08e29d84bff19"
     }
   ],
   "notes": "ISIN discovery catalogue only; an ISIN is not a verified quote or a fully enriched bond record."
